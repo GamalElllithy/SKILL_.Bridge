@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student Hub في SkillBridge يعرض رحلة الطالب من الاكتمال الأولي إلى Talent DNA والخطوات القادمة.">
+  <title>SkillBridge | Student Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="student-hub">
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">SB</span>
+        <span class="brand-copy">
+          <strong>SkillBridge</strong>
+          <span>Student Flow</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" data-nav-links>
+        <a href="../index.html" data-link-current="home">الرئيسية</a>
+        <a href="./student-hub.html" data-link-current="student-hub">Student Hub</a>
+        <a href="./talent-passport.html" data-link-current="talent-passport">Passport</a>
+        <a href="./opportunities.html" data-link-current="opportunities">Smart Apply</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="button button-secondary" href="./talent-passport.html">Talent Passport</a>
+        <a class="button button-primary" href="./opportunities.html">الفرص المناسبة</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <div class="container dashboard-grid">
+        <aside class="sidebar-stack" data-reveal>
+          <article class="sidebar-card">
+            <span class="profile-kicker">Student profile</span>
+            <h1 class="profile-name" data-student-name></h1>
+            <p class="copy" data-student-stage></p>
+            <div class="profile-target" data-student-target></div>
+
+            <div class="stats-strip">
+              <article>
+                <strong data-profile-completion></strong>
+                <span>اكتمال الحساب</span>
+              </article>
+              <article>
+                <strong data-match-score></strong>
+                <span>أفضل توافق حالي</span>
+              </article>
+            </div>
+          </article>
+
+          <article class="sidebar-card">
+            <span class="eyebrow">Clear next step</span>
+            <h3>المستخدم هنا لا يحتار.</h3>
+            <p>هذه الصفحة تجمع أهم 3 أسئلة عند الطالب: أنا مين؟ مستوايا إيه؟ أعمل إيه بعد كده؟</p>
+            <div class="cta-row">
+              <a class="button button-primary button-small" href="./talent-passport.html">شوف Passport</a>
+              <a class="button button-secondary button-small" href="./opportunities.html">افتح Smart Apply</a>
+            </div>
+          </article>
+        </aside>
+
+        <div class="surface-card" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">Student Hub</span>
+            <h2 class="title">Dashboard واحدة تختصر الوضع الحالي والخطوة التالية.</h2>
+            <p class="copy">
+              بدل تنقل الطالب بين صفحات كثيرة، هذه الشاشة تقدم قراءة مختصرة لحالته: Talent DNA، عناصر القوة، gaps، وقائمة أفعال مباشرة تساعده يتقدم للأمام.
+            </p>
+          </div>
+
+          <section class="section-copy">
+            <h3 class="title">Talent DNA Snapshot</h3>
+            <div class="dna-grid" data-dna-grid></div>
+          </section>
+
+          <section class="section-copy section-tight">
+            <div class="summary-grid">
+              <article class="surface-card">
+                <span class="mini-label">نقاط القوة</span>
+                <ul class="list-checks" data-strengths></ul>
+              </article>
+
+              <article class="surface-card">
+                <span class="mini-label">ما الذي ينقصك</span>
+                <ul class="detail-list" data-gaps></ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="section-copy section-tight">
+            <h3 class="title">Next Actions</h3>
+            <div class="actions-grid" data-actions></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Journey Map</span>
+          <h2 class="title">رحلة الطالب داخل المنصة مرتبة ومفهومة من أول خطوة.</h2>
+        </div>
+
+        <div class="timeline-grid" data-timeline></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Student Hub مصمم كبداية أساسية يمكن تحويلها لاحقًا إلى Dashboard route داخل أي framework.</p>
+      <a href="../README.md">التوثيق</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

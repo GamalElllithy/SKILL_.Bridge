@@ -1,0 +1,56 @@
+<svg width="1120" height="280" viewBox="0 0 1120 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">SkillBridge premium logo</title>
+  <desc id="desc">SkillBridge premium wordmark with a digital bridge symbol.</desc>
+  <defs>
+    <radialGradient id="sky" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(94 70) rotate(52) scale(214 234)">
+      <stop stop-color="#213777"/>
+      <stop offset="0.42" stop-color="#0B1830"/>
+      <stop offset="1" stop-color="#050A12"/>
+    </radialGradient>
+    <linearGradient id="frame" x1="28" y1="24" x2="234" y2="248" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78FFF2"/>
+      <stop offset="0.42" stop-color="#5B5FEE"/>
+      <stop offset="1" stop-color="#1FB6A6"/>
+    </linearGradient>
+    <linearGradient id="road" x1="132" y1="122" x2="132" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5FAFF"/>
+      <stop offset="0.36" stop-color="#79F4EA"/>
+      <stop offset="1" stop-color="#5B5FEE"/>
+    </linearGradient>
+    <linearGradient id="rail" x1="51" y1="120" x2="213" y2="196" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6EDBD0"/>
+      <stop offset="0.52" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8490FF"/>
+    </linearGradient>
+    <linearGradient id="word" x1="298" y1="76" x2="884" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.62" stop-color="#EEF5FF"/>
+      <stop offset="1" stop-color="#A8B8FF"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect x="24" y="22" width="224" height="224" rx="62"/>
+    </clipPath>
+  </defs>
+  <rect x="24" y="22" width="224" height="224" rx="62" fill="url(#sky)"/>
+  <rect x="25.5" y="23.5" width="221" height="221" rx="60.5" stroke="url(#frame)" stroke-width="3"/>
+  <g clip-path="url(#clip)">
+    <path d="M52 158L111 103C124 91 140 91 153 103L212 158" stroke="url(#rail)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M70 157L119 117C128 109 140 109 149 117L198 157" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"/>
+    <path d="M105 102V170" stroke="#BDFCF5" stroke-width="10" stroke-linecap="round" opacity="0.86"/>
+    <path d="M159 102V170" stroke="#DDE3FF" stroke-width="10" stroke-linecap="round" opacity="0.86"/>
+    <path d="M54 163H210" stroke="#07111C" stroke-width="20" stroke-linecap="round" opacity="0.62"/>
+    <path d="M54 154H210" stroke="url(#rail)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M94 151L73 240H191L170 151H94Z" fill="url(#road)"/>
+    <path d="M94 151L73 240H191L170 151H94Z" stroke="#FFFFFF" stroke-width="3" opacity="0.32"/>
+    <path d="M132 158V224" stroke="#07111C" stroke-width="4" stroke-linecap="round" stroke-dasharray="9 9" opacity="0.38"/>
+    <circle cx="53" cy="154" r="20" fill="#6EDBD0"/>
+    <circle cx="211" cy="154" r="20" fill="#5B5FEE"/>
+    <circle cx="132" cy="102" r="16" fill="#F7FBFF"/>
+    <circle cx="132" cy="102" r="7" fill="#5B5FEE"/>
+    <circle cx="53" cy="154" r="10" fill="#07111C" opacity="0.9"/>
+    <circle cx="211" cy="154" r="10" fill="#07111C" opacity="0.9"/>
+    <path d="M53 154H211" stroke="#7EFFF5" stroke-width="2" stroke-linecap="round" opacity="0.78"/>
+  </g>
+  <text x="292" y="127" fill="url(#word)" font-family="Outfit, Arial, sans-serif" font-size="82" font-weight="800" letter-spacing="0">SkillBridge</text>
+  <text x="297" y="178" fill="#A7B6C9" font-family="Cairo, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="3">FROM SKILLS TO REAL OPPORTUNITIES</text>
+</svg>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Talent Passport في SkillBridge يقدم ملخصًا بصريًا احترافيًا لقيمة الطالب ونموه ومشاريعه.">
+  <title>SkillBridge | Talent Passport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="talent-passport">
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">SB</span>
+        <span class="brand-copy">
+          <strong>SkillBridge</strong>
+          <span>Talent Passport</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" data-nav-links>
+        <a href="../index.html" data-link-current="home">الرئيسية</a>
+        <a href="./student-hub.html" data-link-current="student-hub">Student Hub</a>
+        <a href="./talent-passport.html" data-link-current="talent-passport">Talent Passport</a>
+        <a href="./opportunities.html" data-link-current="opportunities">Smart Apply</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="button button-secondary" href="./student-hub.html">ارجع للـ Hub</a>
+        <a class="button button-primary" href="./opportunities.html">الفرص المناسبة</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <div class="container passport-grid">
+        <article class="passport-panel" data-reveal>
+          <div class="passport-top">
+            <div>
+              <span class="passport-id">PASS / SKB / 2026</span>
+              <h1 class="title" data-passport-headline></h1>
+            </div>
+            <div class="passport-score">
+              <strong data-passport-score></strong>
+              <span>strength index</span>
+            </div>
+          </div>
+
+          <p class="copy" data-passport-summary></p>
+
+          <div class="passport-meta">
+            <span>Projects ready</span>
+            <span>Growth tracked</span>
+            <span>Company-friendly</span>
+          </div>
+
+          <div data-passport-dna></div>
+        </article>
+
+        <div class="sidebar-stack" data-reveal>
+          <article class="sidebar-card">
+            <span class="eyebrow">Why Passport</span>
+            <h3>بديل محترف للـ CV التقليدي.</h3>
+            <p>الشركة لا تريد قراءة ملف طويل لتفهم قيمة الطالب. Talent Passport يلخص ما يهم في ثوانٍ.</p>
+          </article>
+
+          <article class="sidebar-card">
+            <span class="mini-label">Highlights</span>
+            <ul class="list-checks" data-passport-highlights></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="eyebrow">Passport Stamps</span>
+          <h2 class="title">الأختام والمؤشرات توصل الثقة بسرعة للشركة.</h2>
+        </div>
+
+        <div class="stamp-grid" data-passport-stamps></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Talent Passport هنا متصمم كصفحة مستقلة يمكن تحويلها لاحقًا إلى profile summary reusable component.</p>
+      <a href="../README.md">التوثيق</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

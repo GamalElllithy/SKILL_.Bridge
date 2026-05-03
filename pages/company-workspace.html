@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Company Workspace في SkillBridge يوضح metrics وفرز ذكي للمرشحين وinsights تساعد الشركة في اتخاذ القرار.">
+  <title>SkillBridge | Company Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body data-page="company-workspace">
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark">SB</span>
+        <span class="brand-copy">
+          <strong>SkillBridge</strong>
+          <span>Company Workspace</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" data-nav-links>
+        <a href="../index.html" data-link-current="home">الرئيسية</a>
+        <a href="./company-workspace.html" data-link-current="company-workspace">Workspace</a>
+        <a href="./job-dna.html" data-link-current="job-dna">Job DNA</a>
+        <a href="./student-hub.html" data-link-current="student-hub">Student Flow</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="button button-secondary" href="./job-dna.html">افتح Job DNA</a>
+        <a class="button button-primary" href="./student-hub.html">شوف رحلة الطالب</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-tight">
+      <div class="container company-grid">
+        <aside class="sidebar-stack" data-reveal>
+          <article class="sidebar-card">
+            <span class="profile-kicker">Company profile</span>
+            <h1 class="profile-name" data-company-name></h1>
+            <p class="copy">الدور الحالي: <strong data-focus-role></strong></p>
+
+            <div class="stats-strip">
+              <article>
+                <strong data-open-roles></strong>
+                <span>أدوار مفتوحة</span>
+              </article>
+              <article>
+                <strong data-avg-fit></strong>
+                <span>متوسط التوافق</span>
+              </article>
+              <article>
+                <strong data-reviewed-today></strong>
+                <span>مرشحًا تمت مراجعته اليوم</span>
+              </article>
+              <article>
+                <strong>Shortlist</strong>
+                <span>مرتبة حسب القيمة</span>
+              </article>
+            </div>
+          </article>
+
+          <article class="sidebar-card">
+            <span class="eyebrow">Hiring Logic</span>
+            <h3>واجهة الشركة تبدأ بالقرار، لا بالفوضى.</h3>
+            <p>المطلوب هنا أن يرى صاحب العمل أهم الأرقام، ثم shortlist، ثم insights تساعده يتحرك بسرعة.</p>
+          </article>
+        </aside>
+
+        <div class="surface-card" data-reveal>
+          <div class="section-head">
+            <span class="eyebrow">Company Workspace</span>
+            <h2 class="title">لوحة تحكم تساعد على الاختيار السريع بدل مراجعة عشرات الملفات.</h2>
+            <p class="copy">
+              التصميم هنا موجه لاتخاذ القرار: metrics في البداية، pipeline مختصر، ثم المرشحون الأفضل مع badges ومخاطر محتملة لكل واحد.
+            </p>
+          </div>
+
+          <div class="dna-grid" data-company-metrics></div>
+
+          <section class="section-copy section-tight">
+            <h3 class="title">Hiring Pipeline</h3>
+            <div class="pipeline-grid" data-pipeline></div>
+          </section>
+
+          <section class="section-copy section-tight">
+            <h3 class="title">Top Shortlist</h3>
+            <div class="candidate-grid" data-shortlist></div>
+          </section>
+
+          <section class="section-copy section-tight">
+            <article class="surface-card">
+              <span class="mini-label">Insights</span>
+              <ul class="insight-list" data-insights></ul>
+            </article>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Company Workspace جاهزة لاحقًا لتغذى ببيانات حقيقية من backend أو ATS integration.</p>
+      <a href="../README.md">التوثيق</a>
+    </div>
+  </footer>
+
+  <script src="../assets/js/mock-data.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
